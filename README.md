@@ -1,6 +1,6 @@
 # GAME-SDL-STRATEGY-MirrorMagic
 
-## 3.3.0-os2-sdl3r2 (SDL3)
+## 3.3.0r2 (SDL3)
 
 * **Ctrl+X** quits the game.
 * **Alt+Enter** switches between full screen and window.
